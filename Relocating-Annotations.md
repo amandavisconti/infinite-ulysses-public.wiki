@@ -29,6 +29,6 @@ These find/replace paths will obviously depend on what page structure you starte
 3. If you're moving to a different URL (e.g. I was bringing annotations from my live site to one with a local URL), search for uri in the node export and alter it to fit the new site's URL.  
 4. Now we're going to compare the two annotation exports to figure out what needs to be changed. You'll be looking at the ranges array (begins "'ranges' => array(") to compare the text stored as "value" (just ignore the safe value that's below it). To make comparison easy, I inserted a line break in front of each \/ and then pasted these into a spreadsheet:  
 
-![Screenshot of spreadsheet used to compare annotation location paths](https://raw.githubusercontent.com/amandavisconti/infinite-ulysses-public/master/Technical%20Instructions/RangeSpreadsheetExample.png)  
+![Screenshot of spreadsheet used to compare annotation location paths](https://raw.githubusercontent.com/amandavisconti/infinite-ulysses-dissertation/master/Technical%20Instructions/RangeSpreadsheetExample.png)  
 
 The colors show how I lumped together parts of the path that needed to be replaced by other parts (green was replaced with red, dark blue replaced by light blue). The start and end offset lines should stay the same. Using this information, you can now go to your old website and export all your annotations, use these finds/replaces on the file holding all the annotations, and import it to the new site. Your highlights should show up correctly.
