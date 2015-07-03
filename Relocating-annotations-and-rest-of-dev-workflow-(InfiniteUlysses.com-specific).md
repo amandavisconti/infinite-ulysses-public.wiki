@@ -15,11 +15,6 @@ TO UPDATE LOCAL SITE:
 Search for
 \/div[1]\/div[3]\/div[1]\/article[1]\/div[1]\/div[1]\/div[1]\/div[1]\/div[1]\/div[1]\/p[1]
 
-Replace with empty
-
-Search for
-\/div[1]\/div[3]\/div[1]\/article[1]\/div[1]\/div[1]\/div[1]\/div[1]\/div[1]\/div[1]\/p[1]
-
-Replace with empty
+Replace with empty (this gets the pieces both before and after the shared middle code)
 
 Check whether annotation on Introibo works or breaks, as it is a test case for whether any annotations with /em at end are broken by import process.
