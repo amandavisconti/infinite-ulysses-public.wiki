@@ -18,3 +18,5 @@ Search for
 Replace with empty (this gets the pieces both before and after the shared middle code)
 
 Check whether annotation on Introibo works or breaks, as it is a test case for whether any annotations with /em at end are broken by import process.
+
+Currently not updating safe value ranges.
