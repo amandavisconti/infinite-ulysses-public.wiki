@@ -4,7 +4,7 @@ TO UPDATE LOCAL COPY BEFORE PUSHING BACK OVER LIVE SITE:
 
 1. Also copy all user accounts (catch new signups)
 2. All bookmark flags (people's latest bookmark placement)
-================
+
 TO UPDATE LOCAL SITE:
  
 1. On local, delete all annotations AND tags
