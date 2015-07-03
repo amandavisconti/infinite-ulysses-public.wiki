@@ -1,6 +1,7 @@
 #Notes on InfiniteUlysses.com-specific imports
 
-TO UPDATE LOCAL COPY BEFORE PUSHING BAK OVER LIVE SITE:
+TO UPDATE LOCAL COPY BEFORE PUSHING BACK OVER LIVE SITE:
+
 1. Also copy all user accounts (catch new signups)
 2. All bookmark flags (people's latest bookmark placement)
 ================
